@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Portfolio</title>
+
+  <!-- Google Fonts -->
+  <link
+    href="https://fonts.googleapis.com/css2?family=Coiny&family=Iceland&family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Story+Script&display=swap"
+    rel="stylesheet">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- EmailJS SDK -->
+  <script src="https://cdn.emailjs.com/sdk/3.2/email.min.js"></script>
+</head>
+
+<body>
+
+  <!-- Navbar -->
+  <nav>
+    <h2 style="text-transform: uppercase;"><span style="color: red;">p</span>ortfolio</h2>
+    <ul>
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skill">Skill</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Home Section -->
+  <section id="home">
+    <div class="home-bg">
+      <img src="/img/360_F_391461057_5P0BOWl4lY442Zoo9rzEeJU0S2c1WDZR.jpg" alt="">
+    </div>
+    <div class="content-home">
+      <h1>Frontend Developer</h1>
+    </div>
+    <div class="port">
+      <p>This is my Portfolio Website</p>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about">
+    <div class="content-about">
+      <div class="slide">
+        <h1 class="reveal">About Me</h1>
+        <p class="reveal">I am passionate about creating simple and effective websites that connect ideas with people.
+          With a strong interest in design and coding, I enjoy working with HTML, CSS, and modern web tools to bring
+          creative visions to life.
+          My goal is to build user‑friendly experiences that are both visually appealing and easy to navigate. This
+          space reflects my journey of learning, experimenting, and sharing knowledge with others.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skill">
+    <div class="content-skills">
+      <div class="slide">
+        <h1 class="reveal">My Skills</h1>
+        <img src="/img/a27d14a27b5ef7d35c241d5cc9c1deb4.jpg" alt="" class="reveal">
+        <img src="/img/a27d14a27b5ef7d35c241d5cc9c1deb4.jpg" alt="" class="reveal">
+        <img src="/img/a27d14a27b5ef7d35c241d5cc9c1deb4.jpg" alt="" class="reveal">
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact-section">
+    <h1 class="contact-heading">Contact me</h1>
+    <div class="contact-container">
+      <form id="contact-form" class="glass-form" action="https://formspree.io/f/xojkkqyy" method="POST">
+
+        <div class="form-group">
+          <input type="text" name="name" id="name" required>
+          <label for="name">Name</label>
+          <span class="underline"></span>
+        </div>
+
+        <div class="form-group">
+          <input type="email" name="email" id="email" required>
+          <label for="email">Email</label>
+          <span class="underline"></span>
+        </div>
+
+        <div class="form-group">
+          <textarea name="message" id="message" required></textarea>
+          <label for="message">Message</label>
+          <span class="underline"></span>
+        </div>
+
+        <button type="submit" id="submit-btn"><b>Send Message</b></button>
+        <p id="response-message" style="display: none; text-align: center; margin-top: 15px; color: #fff;"></p>
+
+      </form>
+    </div>
+  </section>
+  <div class="copyright">
+            <div class="bg-copyright">
+                <p>© 2026 BALA | Designed & Developed by BALA</p>
+            </div>
+        </div>
+  <!-- JS -->
+  <script src="/script (1).js"></script>
+</body>
+
+</html>
